@@ -10,6 +10,7 @@ Berkas rangkaian untuk buku *Analisis Rangkaian Listrik*.
 | `contoh-3-4.sch` | Supernode: baterai mengambang dan lampu indikator | v2 = 18 V, v3 = 24 V, arus baterai -2,5 A |
 | `contoh-3-5.sch` | Supernode: sumber tegangan dependen (CCVS) | v2 = 36 V, v3 = 48 V |
 | `contoh-3-6.sch` | Inspeksi: dua panel surya dan tiga beban | v1 = 25 V, v2 = 20 V, v3 = 30 V |
+| `contoh-3-7.sch` | Mesh: catu daya dua kutub dengan beban tidak seimbang | va = 44 V, vn = 4 V, vb = -46 V, arus sumber -4 A dan -2 A |
 
 ## Cara menjalankan
 
