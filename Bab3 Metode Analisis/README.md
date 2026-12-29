@@ -7,6 +7,8 @@ Berkas rangkaian untuk buku *Analisis Rangkaian Listrik*.
 | `contoh-3-1.sch` | Dua catu daya dan dua beban | v2 = 20 V, v3 = 18 V |
 | `contoh-3-2.sch` | Panel surya, lampu LED, dan baterai | v1 = 24 V, v2 = 18 V, arus baterai 2 A |
 | `contoh-3-3.sch` | Sumber arus dependen (CCCS) | v2 = 36 V, v3 = 30 V |
+| `contoh-3-4.sch` | Supernode: baterai mengambang dan lampu indikator | v2 = 18 V, v3 = 24 V, arus baterai -2,5 A |
+| `contoh-3-5.sch` | Supernode: sumber tegangan dependen (CCVS) | v2 = 36 V, v3 = 48 V |
 
 ## Cara menjalankan
 
