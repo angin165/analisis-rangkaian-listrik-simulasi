@@ -14,6 +14,7 @@ Berkas rangkaian untuk buku *Analisis Rangkaian Listrik*.
 | `contoh-3-8.sch` | Mesh dengan sumber arus: panel surya di ujung saluran | va = 44 V, vb = 40 V, arus sumber -4 A |
 | `contoh-3-9.sch` | Supermesh: lampu LED arus konstan di antara dua beban | va = 39 V, vL = 36 V, vb = 32 V, arus sumber -9 A |
 | `contoh-3-10.sch` | Supermesh: sumber arus dependen (VCCS) | va = 36 V, vo = 30 V, arus sumber -6 A |
+| `contoh-3-11.sch` | Inspeksi mesh: baterai di cabang bersama | va = 40 V, vt = 36 V, vb = 30 V, arus sumber -8 A, arus baterai -2 A |
 
 ## Cara menjalankan
 
