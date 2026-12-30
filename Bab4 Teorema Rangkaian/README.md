@@ -6,6 +6,8 @@ Berkas rangkaian untuk buku *Analisis Rangkaian Listrik*.
 |---|---|---|
 | `contoh-4-1.sch` | Linearitas: tegangan sumber 20 V dan 40 V | vo1 = 10 V, vo2 = 20 V, arus sumber -4 A dan -8 A |
 | `contoh-4-2.sch` | Linearitas: kedua sumber, hanya Vs, dan hanya Is | vo1 = 32 V, vo2 = 24 V, vo3 = 8 V |
+| `contoh-4-3.sch` | Superposisi: dua catu daya dan lampu LED | va1 = 15 V, va2 = 12 V, va3 = 6 V, va4 = -3 V |
+| `contoh-4-4.sch` | Superposisi dengan sumber arus dependen (CCCS) | vo1 = 16 V, vo2 = 18 V, vo3 = -2 V |
 
 ## Cara menjalankan
 
