@@ -10,6 +10,9 @@ Berkas rangkaian untuk buku *Analisis Rangkaian Listrik*.
 | `contoh-4-4.sch` | Superposisi dengan sumber arus dependen (CCCS) | vo1 = 16 V, vo2 = 18 V, vo3 = -2 V |
 | `contoh-4-5.sch` | Transformasi sumber: rangkaian awal dan hasil transformasi | va1 = 24 V, vo1 = 12 V, vo2 = 12 V |
 | `contoh-4-6.sch` | Transformasi sumber dependen (VCVS) | vo = 40 V, vk = 44 V |
+| `contoh-4-7.sch` | Thevenin: rangkaian awal dan rangkaian ekivalen, beban 6 Ohm | va1 = 18 V, va2 = 18 V |
+| `contoh-4-8.sch` | Norton: terminal hubung terbuka dan hubung singkat | va1 = 36 V, arus Vsc2 = 6 A |
+| `contoh-4-9.sch` | Thevenin dengan sumber dependen: hubung terbuka dan injeksi 1 A | vo1 = 18 V, vo2 = 1 V |
 
 ## Cara menjalankan
 
