@@ -12,6 +12,8 @@ Berkas rangkaian untuk buku *Analisis Rangkaian Listrik*.
 | `contoh-3-6.sch` | Inspeksi: dua panel surya dan tiga beban | v1 = 25 V, v2 = 20 V, v3 = 30 V |
 | `contoh-3-7.sch` | Mesh: catu daya dua kutub dengan beban tidak seimbang | va = 44 V, vn = 4 V, vb = -46 V, arus sumber -4 A dan -2 A |
 | `contoh-3-8.sch` | Mesh dengan sumber arus: panel surya di ujung saluran | va = 44 V, vb = 40 V, arus sumber -4 A |
+| `contoh-3-9.sch` | Supermesh: lampu LED arus konstan di antara dua beban | va = 39 V, vL = 36 V, vb = 32 V, arus sumber -9 A |
+| `contoh-3-10.sch` | Supermesh: sumber arus dependen (VCCS) | va = 36 V, vo = 30 V, arus sumber -6 A |
 
 ## Cara menjalankan
 
