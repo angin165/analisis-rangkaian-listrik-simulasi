@@ -13,6 +13,7 @@ Berkas rangkaian untuk buku *Analisis Rangkaian Listrik*.
 | `contoh-4-7.sch` | Thevenin: rangkaian awal dan rangkaian ekivalen, beban 6 Ohm | va1 = 18 V, va2 = 18 V |
 | `contoh-4-8.sch` | Norton: terminal hubung terbuka dan hubung singkat | va1 = 36 V, arus Vsc2 = 6 A |
 | `contoh-4-9.sch` | Thevenin dengan sumber dependen: hubung terbuka dan injeksi 1 A | vo1 = 18 V, vo2 = 1 V |
+| `contoh-4-10.sch` | Transfer daya maksimum: RL = 5, 10, dan 20 Ohm | va1 = 13.33 V, va2 = 20 V, va3 = 26.67 V |
 
 ## Cara menjalankan
 
