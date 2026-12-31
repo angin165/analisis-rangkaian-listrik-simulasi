@@ -10,6 +10,8 @@ Berkas skematik Qucs-S untuk contoh pada Bab 7 buku *Analisis Rangkaian Listrik*
 | `contoh-7-4.sch` | Kumparan relai dengan resistor paralel, sakelar dibuka pada 5 ms | v sekitar -48 V, i = 0.149 A pada 11.93 ms |
 | `contoh-7-5.sch` | Empat arus undak mengisi kapasitor 10 uF, tegangannya gabungan fungsi ramp | v = 1.5 V pada 5 ms, 3 V pada 15 ms, 1.5 V pada 30 ms |
 | `contoh-7-6.sch` | Arus kapasitor untuk waktu naik 1 ms dan 0.1 ms, mendekati impuls | 0.12 A selama 1 ms, 1.2 A selama 0.1 ms |
+| `contoh-7-7.sch` | Pengisian awal kapasitor 5000 uF dari 48 V melalui resistor 24 Ohm | arus mula 2 A, v = 45.61 V pada 0.36 s |
+| `contoh-7-8.sch` | Beban kedua disambungkan pada 5 ms, beban pertama paralel dengan kapasitor | v = 16 V, 13.46 V pada 8 ms, 12.01 V pada 25 ms |
 
 ## Cara menjalankan
 
