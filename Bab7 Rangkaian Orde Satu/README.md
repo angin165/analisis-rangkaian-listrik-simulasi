@@ -6,6 +6,8 @@ Berkas skematik Qucs-S untuk contoh pada Bab 7 buku *Analisis Rangkaian Listrik*
 |---|---|---|
 | `contoh-7-1.sch` | Pelepasan muatan kapasitor 200 uF melalui resistor 10 kOhm | v = 14.72 V pada 2 s, 5 V pada 4.16 s |
 | `contoh-7-2.sch` | Beban dengan kapasitor saat sumber terputus pada 20 ms | v = 20 V, lalu 15 V pada 48.8 ms |
+| `contoh-7-3.sch` | Induktor 40 mH dengan arus mula 3 A, resistor 12 Ohm dan 6 Ohm paralel | v = 4.41 V dan i = 1.10 A pada 10 ms |
+| `contoh-7-4.sch` | Kumparan relai dengan resistor paralel, sakelar dibuka pada 5 ms | v sekitar -48 V, i = 0.149 A pada 11.93 ms |
 
 ## Cara menjalankan
 
