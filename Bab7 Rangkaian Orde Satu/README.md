@@ -14,6 +14,8 @@ Berkas skematik Qucs-S untuk contoh pada Bab 7 buku *Analisis Rangkaian Listrik*
 | `contoh-7-8.sch` | Beban kedua disambungkan pada 5 ms, beban pertama paralel dengan kapasitor | v = 16 V, 13.46 V pada 8 ms, 12.01 V pada 25 ms |
 | `contoh-7-9.sch` | Kumparan kontaktor 24 Ohm dan 0.48 H dihubungkan ke 48 V | arus 1.5 A pada 27.7 ms, arus akhir 2 A |
 | `contoh-7-10.sch` | Resistor penghemat disisipkan seri dengan kumparan kontaktor pada 10 ms | arus 2 A turun menjadi 1.01 A pada 60 ms |
+| `contoh-7-11.sch` | Penunda waktu: pengisian RC diikuti penguat non-inverting | vo = 6.01 V pada 0.92 s, 9.93 V pada 5 s |
+| `contoh-7-12.sch` | Integrator dengan dan tanpa resistor paralel | vo1 = -4.97 V dan vo2 = -12 V (saturasi) pada 5 s |
 
 ## Cara menjalankan
 
