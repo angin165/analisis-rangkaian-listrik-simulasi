@@ -14,6 +14,8 @@ Berkas rangkaian untuk buku *Analisis Rangkaian Listrik*.
 | `contoh-6-8.sch` | Susunan empat induktor 10 mH untuk arus 3 A | v = 30 V, Pr1 = Pr2 = 1.5 A |
 | `contoh-6-9.sch` | Integrator dengan input 4 V dan -2 V | vo = -4 V pada 10 ms, 0 pada 30 ms |
 | `contoh-6-10.sch` | Integrator penjumlah untuk menghitung volume air | vo = -6 V pada 180 s |
+| `contoh-6-11.sch` | Diferensiator dengan input trapesium | vo = -6 V, 0, lalu 3 V |
+| `contoh-6-12.sch` | Diferensiator untuk mengukur percepatan lift | vo = -1.25 V, 0, lalu 1 V |
 
 ## Cara menjalankan
 
