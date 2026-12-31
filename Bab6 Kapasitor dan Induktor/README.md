@@ -10,6 +10,10 @@ Berkas rangkaian untuk buku *Analisis Rangkaian Listrik*.
 | `contoh-6-4.sch` | Susunan empat kapasitor 100 uF, sumber 40 V | v2 = 20 V, arus 0.4 A |
 | `contoh-6-5.sch` | Arus induktor 20 mH dari tegangan 6 V, 0, dan -12 V | arus terbesar 1.5 A |
 | `contoh-6-6.sch` | Kapasitor dan induktor pada kondisi dc tunak (tekan F8) | va = vc = 24 V, Pr1 = 4 A, Vs = -6 A |
+| `contoh-6-7.sch` | Induktor seri dan paralel | v = 42 V, Pr1 = 2 A, Pr2 = 1 A |
+| `contoh-6-8.sch` | Susunan empat induktor 10 mH untuk arus 3 A | v = 30 V, Pr1 = Pr2 = 1.5 A |
+| `contoh-6-9.sch` | Integrator dengan input 4 V dan -2 V | vo = -4 V pada 10 ms, 0 pada 30 ms |
+| `contoh-6-10.sch` | Integrator penjumlah untuk menghitung volume air | vo = -6 V pada 180 s |
 
 ## Cara menjalankan
 
