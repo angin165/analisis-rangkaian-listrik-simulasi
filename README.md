@@ -11,5 +11,6 @@ Berkas simulasi untuk buku *Analisis Rangkaian Listrik*. Setiap folder berisi ra
 | [Bab5 Penguat Operasional](Bab5%20Penguat%20Operasional) | 5. Penguat Operasional |
 | [Bab6 Kapasitor dan Induktor](Bab6%20Kapasitor%20dan%20Induktor) | 6. Kapasitor dan Induktor |
 | [Bab7 Rangkaian Orde Satu](Bab7%20Rangkaian%20Orde%20Satu) | 7. Rangkaian Orde Satu |
+| [Bab8 Rangkaian Orde Dua](Bab8%20Rangkaian%20Orde%20Dua) | 8. Rangkaian Orde Dua |
 
 Cara menjalankan ada di README setiap folder.
