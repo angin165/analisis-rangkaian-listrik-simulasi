@@ -4,6 +4,8 @@ Berkas simulasi untuk buku *Analisis Rangkaian Listrik*. Setiap folder berisi ra
 
 | Folder | Bab |
 |---|---|
+| [Bab1 Konsep Dasar](Bab1%20Konsep%20Dasar) | 1. Konsep Dasar |
+| [Bab2 Hukum Dasar](Bab2%20Hukum%20Dasar) | 2. Hukum Dasar |
 | [Bab3 Metode Analisis](Bab3%20Metode%20Analisis) | 3. Metode Analisis |
 | [Bab4 Teorema Rangkaian](Bab4%20Teorema%20Rangkaian) | 4. Teorema Rangkaian |
 | [Bab5 Penguat Operasional](Bab5%20Penguat%20Operasional) | 5. Penguat Operasional |
