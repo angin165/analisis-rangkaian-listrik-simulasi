@@ -12,5 +12,6 @@ Berkas simulasi untuk buku *Analisis Rangkaian Listrik*. Setiap folder berisi ra
 | [Bab6 Kapasitor dan Induktor](Bab6%20Kapasitor%20dan%20Induktor) | 6. Kapasitor dan Induktor |
 | [Bab7 Rangkaian Orde Satu](Bab7%20Rangkaian%20Orde%20Satu) | 7. Rangkaian Orde Satu |
 | [Bab8 Rangkaian Orde Dua](Bab8%20Rangkaian%20Orde%20Dua) | 8. Rangkaian Orde Dua |
+| [Bab9 Sinusoid dan Fasor](Bab9%20Sinusoid%20dan%20Fasor) | 9. Sinusoid dan Fasor |
 
 Cara menjalankan ada di README setiap folder.
