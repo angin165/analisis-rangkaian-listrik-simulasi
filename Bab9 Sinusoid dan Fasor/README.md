@@ -10,6 +10,7 @@ Berkas rangkaian untuk buku *Analisis Rangkaian Listrik*.
 | `contoh-9-7.sch` | Arus pada R, L, dan C paralel | 2 A, 2 A, 1 A, dan arus total 2,24 A |
 | `contoh-9-9.sch` | Impedansi kumparan | arus 2,5 A, tertinggal 1,29 ms dari tegangan |
 | `contoh-9-10.sch` | Tegangan beban di ujung saluran | tegangan beban 292,6 V, sumber 311 V |
+| `contoh-9-11.sch` | Rangkaian RLC seri | arus 4 A, tegangan induktor 160 V, sumber 100 V |
 
 ## Cara menjalankan
 
